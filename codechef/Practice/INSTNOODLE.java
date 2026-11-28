@@ -14,7 +14,7 @@ class Codechef
 }
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/java/PJA01/problems/INSTNOODLE?tab=Help
-// Solved on: 2026-11-24T23:21:12.098Z
+// Solved on: 2026-11-28T18:21:49.022Z
 
 import java.util.*;
 import java.lang.*;
