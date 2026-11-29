@@ -34,6 +34,6 @@ class Codechef {
 }
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/accenture-interview-questions/ACCNTRE05/problems/DPNMAO13?tab=solution
-// Solved on: 2026-11-29T18:17:12.442Z
+// Solved on: 2026-11-29T18:17:55.128Z
 
 7 12
