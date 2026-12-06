@@ -15,7 +15,7 @@ class Codechef
 }
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/java/PJA01/problems/START01?tab=Help
-// Solved on: 2026-11-24T23:20:44.182Z
+// Solved on: 2026-12-06T17:21:02.300Z
 
 import java.util.Scanner; 
 class Codechef
