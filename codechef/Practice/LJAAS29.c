@@ -9,7 +9,7 @@
 }
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/java/LPJAAS03/problems/LJAAS29?tab=solution
-// Solved on: 2026-11-28T18:21:03.448Z
+// Solved on: 2026-12-07T16:43:28.628Z
 
 public class Main {
     public static void main(String[] args) {
