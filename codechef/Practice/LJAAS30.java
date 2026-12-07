@@ -15,7 +15,7 @@ class Codechef
 }
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/java/LPJAAS03/problems/LJAAS30?tab=solution
-// Solved on: 2026-11-28T18:21:12.903Z
+// Solved on: 2026-12-07T16:43:42.574Z
 
 import java.util.*;
 import java.lang.*;
