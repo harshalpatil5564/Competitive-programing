@@ -1,0 +1,8 @@
+// Problem: Add Two Matrices
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/viewsolution/1134190575
+// Solved on: 2026-12-07T16:41:57.959Z
+
+// source not captured automatically - open the solution page and copy it manually
