@@ -13,6 +13,6 @@ public class DoubleNumber {
 }
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/java/LPJAAS05/problems/LJAAS41
-// Solved on: 2026-11-16T18:06:13.338Z
+// Solved on: 2026-12-10T16:28:01.881Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
